@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Sketching & illustration",
+    "description": "I love sketching and drawing cartoons and caricatures.",
+    "published": true,
+    "image": "/uploads/sketchbook.png",
+    "imageAlt": "A sketchbook with a cartoon portrait and pencil"
+  },
+  {
+    "title": "Travel & exploration",
+    "description": "I’m an avid traveler and have traveled solo. I enjoy exploring new places at my own pace, especially the quiet of the mountains.",
+    "published": true,
+    "image": "/uploads/mountains.png",
+    "imageAlt": "Snowcapped mountains above a quiet lake"
+  }
+]

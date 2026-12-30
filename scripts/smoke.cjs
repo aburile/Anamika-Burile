@@ -1,0 +1,38 @@
+const {chromium}=require('playwright');
+const path=require('path');
+const assert=require('assert/strict');
+(async()=>{
+ const browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{}),args:['--no-sandbox']});
+ const page=await browser.newPage({viewport:{width:1440,height:1000}});
+ const errors=[]; page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('file://'+path.resolve('dist/index.html'));
+ assert.equal(await page.locator('h1').innerText(),'Anamika Burile.');
+ assert.equal(await page.locator('.project-card').count(),10);
+ assert.equal(await page.locator('.project-card:not([hidden])').count(),10);
+ await page.getByRole('button',{name:'AI Lab',exact:true}).click();
+ assert.equal(await page.locator('.project-card:not([hidden])').count(),2);
+ await page.locator('.project-card:not([hidden]) details summary').first().click();
+ assert.equal(await page.locator('details[open]').count(),1);
+ assert.match(await page.locator('details[open]').innerText(),/Jira routing are planned/);
+ await page.getByRole('button',{name:'All projects',exact:true}).click();
+ await page.getByRole('button',{name:'Toggle dark mode'}).click();
+ assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
+ await page.getByRole('button',{name:'Toggle dark mode'}).click();
+ assert.match(await page.locator('#resume a').getAttribute('href'),/Anamika_Burile_Resume_2027.pdf/);
+ assert.equal(await page.locator('#publications article').count(),2);
+ assert.equal(await page.locator('#creative article').count(),2);
+ await page.locator('details[open] summary').first().click();
+ await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+ await page.screenshot({path:'/tmp/portfolio-desktop.png',fullPage:true});
+ await page.setViewportSize({width:390,height:844});
+ await page.reload();
+ await page.getByRole('button',{name:'Toggle navigation'}).click();
+ assert.equal(await page.locator('#menu').getAttribute('aria-expanded'),'true');
+ await page.locator('#nav a[href="#work"]').click();
+ assert.equal(await page.locator('#menu').getAttribute('aria-expanded'),'false');
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+ await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+ await page.screenshot({path:'/tmp/portfolio-mobile.png',fullPage:true});
+ assert.deepEqual(errors,[]);
+ await browser.close(); console.log('PASS: desktop/mobile, filters, case studies, theme, navigation, resume link, hidden samples, no JS errors or mobile horizontal overflow.');
+})().catch(e=>{console.error(e);process.exit(1)})

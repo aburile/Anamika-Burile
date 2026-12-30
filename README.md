@@ -2,6 +2,6 @@
 
 Professional portfolio built with Astro and Pages CMS.
 
-Edit the structured files in `content/` or open this repository in Pages CMS. Media and the downloadable resume live in `public/uploads/`.
+Edit content in Pages CMS on the master branch or update the JSON files in `content/`. Uploaded media and the resume are in `public/uploads/`.
 
-Use Node.js 24, run `npm ci`, then `npm run dev` for local preview or `npm run build` for production.
+Use Node.js 24 and run `npm ci`, then `npm run dev` for a local preview or `npm run build` for a production build.

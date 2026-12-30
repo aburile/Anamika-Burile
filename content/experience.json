@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Salesforce Business Analyst / Digital Platforms",
+    "organization": "IBM",
+    "period": "Aug 2021 – Present",
+    "description": "I lead discovery for patient enrollment and savings programs. I turn gaps in existing workflows into Salesforce user stories, acceptance criteria and data mappings. I also coordinate content approvals, user acceptance testing and HIPAA reviews before release.",
+    "tags": "Salesforce, AEM, Figma, Veeva Vault PromoMats, AWS, MuleSoft, OneTrust, Okta IAM",
+    "published": true
+  },
+  {
+    "title": "Technical Analyst / Scrum Master",
+    "organization": "MARS IT Corporation",
+    "period": "May 2021 – Jul 2021",
+    "description": "Facilitated sprint planning, backlog refinement and program increment planning. Built Rally dashboards and used Jira Align and ServiceNow to help managers track dependencies and resolve delivery issues.",
+    "tags": "Scrum, SAFe, Jira, Jira Align, Rally, ServiceNow, Confluence, Tableau",
+    "published": true
+  },
+  {
+    "title": "Associate Business Analyst",
+    "organization": "HCL America Solutions Inc.",
+    "period": "Jun 2020 – May 2021",
+    "description": "Worked with design and engineering teams to define quality criteria for connected-device apps and privacy features, giving partner teams a consistent basis for release testing. Developed Python automation for REST services and used Android Debug Bridge, Bash, Git and Jenkins to investigate firmware and platform defects. Tracked regression tests and defects in TestRail and Jira. Used Selenium and Tableau to help teams identify release risks and monitor test results.",
+    "tags": "Python, REST, JSON, Android, ADB, AR/AI, Jenkins, Selenium, TestRail, Tableau",
+    "published": true
+  },
+  {
+    "title": "Business Analyst",
+    "organization": "Consultadd Inc.",
+    "period": "Jan 2020 – Jun 2020",
+    "description": "Translated timekeeping, absence and compensation policies into Oracle HCM requirements and test scenarios. Validated payroll formulas and resolved discrepancies during parallel payroll testing. Wrote SQL queries and built Tableau and Power BI dashboards so leaders could monitor workforce and payroll KPIs weekly. Coordinated hire-to-retire testing and post-launch support.",
+    "tags": "Oracle HCM Fusion, SQL, Tableau, Power BI, Process Mapping, UAT",
+    "published": true
+  },
+  {
+    "title": "Design Engineer Intern",
+    "organization": "Awesome Products Inc.",
+    "period": "Aug 2019 – Dec 2019",
+    "description": "Validated sales records with SQL and documented reproducible defects in Jira so engineers could verify fixes against product specifications.",
+    "tags": "SQL, Jira, Test Scripts, Agile",
+    "published": true
+  },
+  {
+    "title": "Business / Data Analyst",
+    "organization": "Sun Enviro Technologies Pvt. Ltd.",
+    "period": "Jul 2016 – Mar 2018",
+    "description": "Led requirements workshops with users and vendors. Documented workflows in UML diagrams and built a Microsoft Access database to track expenses by project phase.",
+    "tags": "UML, MS Access, MS Visio, SQL, JAD, Requirements, Process Design",
+    "published": true
+  }
+]

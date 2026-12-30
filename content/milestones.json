@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Salesforce Platform Administrator",
+    "year": "2026",
+    "description": "Earned Salesforce Certified Platform Administrator credential.",
+    "published": true
+  },
+  {
+    "title": "AI and consulting development",
+    "year": "2026",
+    "description": "Earned IBM Consulting Core Foundation, Growth Behaviors and 2026 IBMer watsonx Challenge badges.",
+    "published": true
+  },
+  {
+    "title": "AI for project and product management",
+    "year": "2025",
+    "description": "Earned PMI generative AI learning badges, Pendo AI for Product Management and AWS Partner Generative AI Essentials training badge.",
+    "published": true
+  },
+  {
+    "title": "PMP certification",
+    "year": "2024",
+    "description": "Earned the Project Management Professional credential from PMI.",
+    "published": true
+  },
+  {
+    "title": "Generative AI foundations",
+    "year": "2024",
+    "description": "Earned IBM Generative & Agentic AI Foundation and IBM watsonx Essentials badges.",
+    "published": true
+  },
+  {
+    "title": "Cloud foundations",
+    "year": "2022",
+    "description": "Earned AWS Certified Cloud Practitioner credential.",
+    "published": true
+  },
+  {
+    "title": "Enterprise digital delivery",
+    "year": "2021",
+    "description": "Joined IBM and began supporting enterprise Salesforce and digital platforms.",
+    "published": true
+  },
+  {
+    "title": "Engineering management",
+    "year": "2019",
+    "description": "Completed master's degree at California State University, East Bay.",
+    "published": true
+  },
+  {
+    "title": "M.Tech. in Chemical Engineering",
+    "year": "2016",
+    "description": "Laxminarayan Innovation Technological University, Nagpur, India",
+    "published": true
+  },
+  {
+    "title": "B.Tech. in Chemical Engineering",
+    "year": "2014",
+    "description": "Laxminarayan Innovation Technological University, Nagpur, India",
+    "published": true
+  }
+]

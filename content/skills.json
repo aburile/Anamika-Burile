@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Business systems analysis",
+    "description": "Stakeholder workshops, requirements gathering, business process mapping, gap analysis, functional and technical specifications, user stories, acceptance criteria, requirements traceability",
+    "published": true
+  },
+  {
+    "title": "Delivery and testing",
+    "description": "Agile SDLC, Scrum, SAFe, backlog prioritization, user acceptance testing (UAT), root cause analysis, Jira, Confluence, ServiceNow, Visio, Lucidchart, Salesforce DX, CI/CD",
+    "published": true
+  },
+  {
+    "title": "Salesforce CRM & platform delivery",
+    "description": "Salesforce CRM, Sales and Service Cloud, Health Cloud, Lightning, Flows, Salesforce DX, Salesforce delivery methodology, Knowledge Management, custom objects, page layouts, profiles, roles, permissions, IAM, Okta MFA",
+    "published": true
+  },
+  {
+    "title": "Integration and privacy",
+    "description": "AWS, MuleSoft, REST APIs, Postman, JSON, XML, source-to-target data mapping, Salesforce Marketing Cloud (SFMC), OneTrust, Okta IAM, HIPAA",
+    "published": true
+  },
+  {
+    "title": "Analytics and AI",
+    "description": "SQL, MySQL, Python, Tableau, Power BI, Google Analytics, KPI reporting, IBM watsonx.ai, watsonx Assistant, IBM Bob, generative AI, prompt design, human review",
+    "published": true
+  },
+  {
+    "title": "Adobe AEM & digital experience",
+    "description": "Adobe Experience Manager (AEM), Adobe Workfront, enterprise CMS, digital content lifecycle, Figma, UX collaboration, content approvals, process design, enterprise design thinking, user research, user-centered design, wireframes and prototyping",
+    "published": true
+  },
+  {
+    "title": "Veeva Vault PromoMats & compliance",
+    "description": "Regulated content management, medical/legal/regulatory review coordination, copy approval, review workflow, content governance, HIPAA review collaboration and compliant digital release readiness",
+    "published": true
+  },
+  {
+    "title": "Oracle HCM Cloud & workforce systems",
+    "description": "Oracle HCM Fusion, Time and Labor, workforce scheduling, timecards, payroll formulas and validation, absence and compensation requirements, integration testing, SQL data extracts, Tableau KPI dashboards, UAT and hypercare",
+    "published": true
+  },
+  {
+    "title": "Data & reporting",
+    "description": "SQL queries, workforce and payroll KPIs, Tableau, Power BI, Google Analytics, post-launch analysis",
+    "published": true
+  },
+  {
+    "title": "Consulting & leadership",
+    "description": "Business case development, consultative selling, client relationships, team leadership, critical thinking, persuasive communication, storytelling, delivery management",
+    "published": true
+  },
+  {
+    "title": "Healthcare & privacy",
+    "description": "Patient consent, OneTrust Preference Center, HIPAA reviews, cookie controls, identifier anonymization, Okta MFA",
+    "published": true
+  },
+  {
+    "title": "Software delivery & testing",
+    "description": "Python, REST services, JSON, Bash, Android Debug Bridge, Git, Jenkins, Selenium, TestRail, quality lifecycle, regression automation, functional testing, Oracle HCM testing",
+    "published": true
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Salesforce CRM",
+    "description": "I design enrollment and service workflows using Health Cloud, Lightning and Flow.",
+    "tags": "Health Cloud, Sales Cloud, Lightning, Flow",
+    "published": true
+  },
+  {
+    "title": "Adobe Experience Manager (AEM)",
+    "description": "I turn Figma prototypes and approved content into release requirements for patient portals.",
+    "tags": "CMS, Digital platforms, Content lifecycle, Adobe Workfront, Figma, UX/UI collaboration",
+    "published": true
+  },
+  {
+    "title": "Veeva Vault PromoMats",
+    "description": "I coordinate medical, legal and regulatory reviews for digital content.",
+    "tags": "Content review, MLR workflow, Copy approval, Compliance coordination, Healthcare, Digital asset review",
+    "published": true
+  },
+  {
+    "title": "Oracle HCM Cloud",
+    "description": "I validate payroll rules and build dashboards for timekeeping and compensation.",
+    "tags": "Oracle HCM Fusion, Time & Labor, Workforce management, Payroll, SQL, Tableau, UAT",
+    "published": true
+  }
+]

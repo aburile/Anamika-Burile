@@ -1,0 +1,1 @@
+{"name":"anamika-burile-portfolio","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"astro dev","build":"astro build","preview":"astro preview","standalone":"node scripts/preview.mjs"},"dependencies":{"astro":"^7.5.3"},"engines":{"node":">=24"}}
